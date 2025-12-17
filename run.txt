@@ -1,0 +1,13 @@
+Start Database: docker start skillgraph-db skillgraph-pg
+
+Start Backend: uvicorn main:app --reload
+
+Start Frontend: streamlit run app.py
+
+The Test:
+
+Select "Variables" (or whatever your seed script starts with).
+
+Write correct code.
+
+Watch the magic: The screen should flash green, balloons fly, and immediately load the next question for "Control Flow" or "Loops" without you clicking anything.
