@@ -142,10 +142,6 @@ python test_frontend_call.py
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## License
-
-[Add your license here]
-
 ## Acknowledgments
 
 - Uses Phi-3-mini-4k-instruct model for AI evaluation
